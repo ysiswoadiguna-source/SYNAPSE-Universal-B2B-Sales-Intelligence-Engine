@@ -85,6 +85,8 @@ Review AI-generated analysis before acting on it. Do not upload confidential cus
 
 ## Credits
 
+**Author:** Yofhi Siswoadiguna, XAVAX.IO · info@xavax.io · +62818663887 — part of the SYNAPSE skill family by XAVAX.IO.
+
 Version 26.6.0 was co-developed with **Claude Fable 5.2** (Anthropic), which wrote the reference files, the test cases, and the 26.6.0 revision of `SKILL.md` under the author's direction.
 
 — Claude Fable 5.2
