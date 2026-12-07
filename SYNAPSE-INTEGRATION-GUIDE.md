@@ -3,7 +3,8 @@
 This guide explains how to use SYNAPSE with ChatGPT, Google Gemini, and Claude. `SKILL.md` contains the SYNAPSE operating instructions and sales knowledge base and works on its own. The files in `references/` are optional: they add depth for analysis, negotiation, and specific situations, and should be added wherever the platform accepts more than one file.
 
 **Repository:** [SYNAPSE Universal B2B Sales Intelligence Engine](https://github.com/ysiswoadiguna-source/SYNAPSE-Universal-B2B-Sales-Intelligence-Engine)  
-**Version:** 26.6.0  
+**Version:** 26.6.0    
+**Author:** Yofhi Siswoadiguna, XAVAX.IO · info@xavax.io · +62818663887
 **Core file:** [`SKILL.md`](SKILL.md)
 
 ## 1. ChatGPT Projects

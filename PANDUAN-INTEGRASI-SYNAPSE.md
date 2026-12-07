@@ -88,3 +88,6 @@ Pisahkan fakta, klaim, dan inferensi. Jangan mengarang informasi yang belum ters
 ---
 
 **Lebih sedikit menebak. Jualan lebih cerdas. Keputusan lebih baik.**
+
+---
+SYNAPSE by XAVAX.IO · Yofhi Siswoadiguna · info@xavax.io · +62818663887
